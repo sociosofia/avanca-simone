@@ -1,0 +1,1003 @@
+{
+  "questions": [
+    {
+      "id": "LIM26-ESP-Q31",
+      "n": 31,
+      "area": "CE",
+      "eixo": "CE-ESP",
+      "topic": "Currículo municipal de 2019",
+      "key": "E",
+      "img": "img/simone/LIM26-ESP-Q31.jpg",
+      "pages": [
+        "img/simone/LIM26-ESP-p9.jpg"
+      ],
+      "base": null,
+      "text": "",
+      "source": "Limeira — Professor Substituto de Educação Especial",
+      "p": 9,
+      "role": "ESP",
+      "preferred": "ESP",
+      "fallback": false,
+      "author": null,
+      "secondary": [
+        "Provas recentes de Limeira"
+      ],
+      "newSpecialist": true,
+      "proof": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/0befc103-f9a0-48f3-98bd-6b620329ac84.pdf",
+      "keyurl": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/cad5c34b-9516-46bc-a720-da4113b605ed.pdf"
+    },
+    {
+      "id": "LIM26-ESP-Q32",
+      "n": 32,
+      "area": "CE",
+      "eixo": "CE-ESP",
+      "topic": "Escola Nova",
+      "key": "E",
+      "img": "img/simone/LIM26-ESP-Q32.jpg",
+      "pages": [
+        "img/simone/LIM26-ESP-p9.jpg"
+      ],
+      "base": null,
+      "text": "",
+      "source": "Limeira — Professor Substituto de Educação Especial",
+      "p": 9,
+      "role": "ESP",
+      "preferred": "ESP",
+      "fallback": false,
+      "author": null,
+      "secondary": [
+        "Provas recentes de Limeira"
+      ],
+      "newSpecialist": true,
+      "proof": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/0befc103-f9a0-48f3-98bd-6b620329ac84.pdf",
+      "keyurl": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/cad5c34b-9516-46bc-a720-da4113b605ed.pdf"
+    },
+    {
+      "id": "LIM26-ESP-Q33",
+      "n": 33,
+      "area": "CE",
+      "eixo": "CE-ESP",
+      "topic": "Surdez e atuação do intérprete",
+      "key": "C",
+      "img": "img/simone/LIM26-ESP-Q33.jpg",
+      "pages": [
+        "img/simone/LIM26-ESP-p9.jpg"
+      ],
+      "base": null,
+      "text": "",
+      "source": "Limeira — Professor Substituto de Educação Especial",
+      "p": 9,
+      "role": "ESP",
+      "preferred": "ESP",
+      "fallback": false,
+      "author": null,
+      "secondary": [
+        "Provas recentes de Limeira"
+      ],
+      "newSpecialist": true,
+      "proof": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/0befc103-f9a0-48f3-98bd-6b620329ac84.pdf",
+      "keyurl": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/cad5c34b-9516-46bc-a720-da4113b605ed.pdf"
+    },
+    {
+      "id": "LIM26-ESP-Q34",
+      "n": 34,
+      "area": "CE",
+      "eixo": "CE-ESP",
+      "topic": "Avaliação pedagógica na Educação Especial",
+      "key": "A",
+      "img": "img/simone/LIM26-ESP-Q34.jpg",
+      "pages": [
+        "img/simone/LIM26-ESP-p10.jpg"
+      ],
+      "base": null,
+      "text": "",
+      "source": "Limeira — Professor Substituto de Educação Especial",
+      "p": 10,
+      "role": "ESP",
+      "preferred": "ESP",
+      "fallback": false,
+      "author": null,
+      "secondary": [
+        "Provas recentes de Limeira"
+      ],
+      "newSpecialist": true,
+      "proof": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/0befc103-f9a0-48f3-98bd-6b620329ac84.pdf",
+      "keyurl": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/cad5c34b-9516-46bc-a720-da4113b605ed.pdf"
+    },
+    {
+      "id": "LIM26-ESP-Q35",
+      "n": 35,
+      "area": "CE",
+      "eixo": "CE-ESP",
+      "topic": "Adequações curriculares",
+      "key": "A",
+      "img": "img/simone/LIM26-ESP-Q35.jpg",
+      "pages": [
+        "img/simone/LIM26-ESP-p10.jpg"
+      ],
+      "base": null,
+      "text": "",
+      "source": "Limeira — Professor Substituto de Educação Especial",
+      "p": 10,
+      "role": "ESP",
+      "preferred": "ESP",
+      "fallback": false,
+      "author": null,
+      "secondary": [
+        "Provas recentes de Limeira"
+      ],
+      "newSpecialist": true,
+      "proof": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/0befc103-f9a0-48f3-98bd-6b620329ac84.pdf",
+      "keyurl": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/cad5c34b-9516-46bc-a720-da4113b605ed.pdf"
+    },
+    {
+      "id": "LIM26-ESP-Q36",
+      "n": 36,
+      "area": "CE",
+      "eixo": "CE-ESP",
+      "topic": "Deficiência intelectual e diversidade pedagógica",
+      "key": "B",
+      "img": "img/simone/LIM26-ESP-Q36.jpg",
+      "pages": [
+        "img/simone/LIM26-ESP-p11.jpg"
+      ],
+      "base": null,
+      "text": "",
+      "source": "Limeira — Professor Substituto de Educação Especial",
+      "p": 11,
+      "role": "ESP",
+      "preferred": "ESP",
+      "fallback": false,
+      "author": null,
+      "secondary": [
+        "Provas recentes de Limeira"
+      ],
+      "newSpecialist": true,
+      "proof": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/0befc103-f9a0-48f3-98bd-6b620329ac84.pdf",
+      "keyurl": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/cad5c34b-9516-46bc-a720-da4113b605ed.pdf"
+    },
+    {
+      "id": "LIM26-ESP-Q37",
+      "n": 37,
+      "area": "CE",
+      "eixo": "CE-ESP",
+      "topic": "Deficiência intelectual e aprendizagem",
+      "key": "D",
+      "img": "img/simone/LIM26-ESP-Q37.jpg",
+      "pages": [
+        "img/simone/LIM26-ESP-p11.jpg"
+      ],
+      "base": null,
+      "text": "",
+      "source": "Limeira — Professor Substituto de Educação Especial",
+      "p": 11,
+      "role": "ESP",
+      "preferred": "ESP",
+      "fallback": false,
+      "author": null,
+      "secondary": [
+        "Provas recentes de Limeira"
+      ],
+      "newSpecialist": true,
+      "proof": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/0befc103-f9a0-48f3-98bd-6b620329ac84.pdf",
+      "keyurl": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/cad5c34b-9516-46bc-a720-da4113b605ed.pdf"
+    },
+    {
+      "id": "LIM26-ESP-Q38",
+      "n": 38,
+      "area": "CE",
+      "eixo": "CE-ESP",
+      "topic": "Deficiência intelectual e organização escolar",
+      "key": "C",
+      "img": "img/simone/LIM26-ESP-Q38.jpg",
+      "pages": [
+        "img/simone/LIM26-ESP-p12.jpg"
+      ],
+      "base": null,
+      "text": "",
+      "source": "Limeira — Professor Substituto de Educação Especial",
+      "p": 12,
+      "role": "ESP",
+      "preferred": "ESP",
+      "fallback": false,
+      "author": null,
+      "secondary": [
+        "Provas recentes de Limeira"
+      ],
+      "newSpecialist": true,
+      "proof": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/0befc103-f9a0-48f3-98bd-6b620329ac84.pdf",
+      "keyurl": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/cad5c34b-9516-46bc-a720-da4113b605ed.pdf"
+    },
+    {
+      "id": "LIM26-ESP-Q39",
+      "n": 39,
+      "area": "CE",
+      "eixo": "CE-ESP",
+      "topic": "Baixa visão",
+      "key": "B",
+      "img": "img/simone/LIM26-ESP-Q39.jpg",
+      "pages": [
+        "img/simone/LIM26-ESP-p12.jpg"
+      ],
+      "base": null,
+      "text": "",
+      "source": "Limeira — Professor Substituto de Educação Especial",
+      "p": 12,
+      "role": "ESP",
+      "preferred": "ESP",
+      "fallback": false,
+      "author": null,
+      "secondary": [
+        "Provas recentes de Limeira"
+      ],
+      "newSpecialist": true,
+      "proof": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/0befc103-f9a0-48f3-98bd-6b620329ac84.pdf",
+      "keyurl": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/cad5c34b-9516-46bc-a720-da4113b605ed.pdf"
+    },
+    {
+      "id": "LIM26-ESP-Q40",
+      "n": 40,
+      "area": "CE",
+      "eixo": "CE-ESP",
+      "topic": "Deficiência visual e exploração do ambiente",
+      "key": "D",
+      "img": "img/simone/LIM26-ESP-Q40.jpg",
+      "pages": [
+        "img/simone/LIM26-ESP-p12.jpg"
+      ],
+      "base": null,
+      "text": "",
+      "source": "Limeira — Professor Substituto de Educação Especial",
+      "p": 12,
+      "role": "ESP",
+      "preferred": "ESP",
+      "fallback": false,
+      "author": null,
+      "secondary": [
+        "Provas recentes de Limeira"
+      ],
+      "newSpecialist": true,
+      "proof": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/0befc103-f9a0-48f3-98bd-6b620329ac84.pdf",
+      "keyurl": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/cad5c34b-9516-46bc-a720-da4113b605ed.pdf"
+    },
+    {
+      "id": "LIM26-ESP-Q41",
+      "n": 41,
+      "area": "CE",
+      "eixo": "CE-ESP",
+      "topic": "Deficiência física",
+      "key": "B",
+      "img": "img/simone/LIM26-ESP-Q41.jpg",
+      "pages": [
+        "img/simone/LIM26-ESP-p13.jpg"
+      ],
+      "base": null,
+      "text": "",
+      "source": "Limeira — Professor Substituto de Educação Especial",
+      "p": 13,
+      "role": "ESP",
+      "preferred": "ESP",
+      "fallback": false,
+      "author": null,
+      "secondary": [
+        "Provas recentes de Limeira"
+      ],
+      "newSpecialist": true,
+      "proof": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/0befc103-f9a0-48f3-98bd-6b620329ac84.pdf",
+      "keyurl": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/cad5c34b-9516-46bc-a720-da4113b605ed.pdf"
+    },
+    {
+      "id": "LIM26-ESP-Q42",
+      "n": 42,
+      "area": "CE",
+      "eixo": "CE-ESP",
+      "topic": "Heterogeneidade e inclusão",
+      "key": "D",
+      "img": "img/simone/LIM26-ESP-Q42.jpg",
+      "pages": [
+        "img/simone/LIM26-ESP-p13.jpg"
+      ],
+      "base": null,
+      "text": "",
+      "source": "Limeira — Professor Substituto de Educação Especial",
+      "p": 13,
+      "role": "ESP",
+      "preferred": "ESP",
+      "fallback": false,
+      "author": null,
+      "secondary": [
+        "Provas recentes de Limeira"
+      ],
+      "newSpecialist": true,
+      "proof": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/0befc103-f9a0-48f3-98bd-6b620329ac84.pdf",
+      "keyurl": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/cad5c34b-9516-46bc-a720-da4113b605ed.pdf"
+    },
+    {
+      "id": "LIM26-ESP-Q43",
+      "n": 43,
+      "area": "CE",
+      "eixo": "CE-ESP",
+      "topic": "Didática — Libâneo",
+      "key": "D",
+      "img": "img/simone/LIM26-ESP-Q43.jpg",
+      "pages": [
+        "img/simone/LIM26-ESP-p13.jpg"
+      ],
+      "base": null,
+      "text": "",
+      "source": "Limeira — Professor Substituto de Educação Especial",
+      "p": 13,
+      "role": "ESP",
+      "preferred": "ESP",
+      "fallback": false,
+      "author": null,
+      "secondary": [
+        "Provas recentes de Limeira"
+      ],
+      "newSpecialist": true,
+      "proof": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/0befc103-f9a0-48f3-98bd-6b620329ac84.pdf",
+      "keyurl": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/cad5c34b-9516-46bc-a720-da4113b605ed.pdf"
+    },
+    {
+      "id": "LIM26-ESP-Q44",
+      "n": 44,
+      "area": "CE",
+      "eixo": "CE-ESP",
+      "topic": "PDI e intervenção pedagógica",
+      "key": "B",
+      "img": "img/simone/LIM26-ESP-Q44.jpg",
+      "pages": [
+        "img/simone/LIM26-ESP-p14.jpg"
+      ],
+      "base": null,
+      "text": "",
+      "source": "Limeira — Professor Substituto de Educação Especial",
+      "p": 14,
+      "role": "ESP",
+      "preferred": "ESP",
+      "fallback": false,
+      "author": null,
+      "secondary": [
+        "Provas recentes de Limeira"
+      ],
+      "newSpecialist": true,
+      "proof": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/0befc103-f9a0-48f3-98bd-6b620329ac84.pdf",
+      "keyurl": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/cad5c34b-9516-46bc-a720-da4113b605ed.pdf"
+    },
+    {
+      "id": "LIM26-ESP-Q45",
+      "n": 45,
+      "area": "CE",
+      "eixo": "CE-ESP",
+      "topic": "PDI e avaliação",
+      "key": "B",
+      "img": "img/simone/LIM26-ESP-Q45.jpg",
+      "pages": [
+        "img/simone/LIM26-ESP-p14.jpg"
+      ],
+      "base": null,
+      "text": "",
+      "source": "Limeira — Professor Substituto de Educação Especial",
+      "p": 14,
+      "role": "ESP",
+      "preferred": "ESP",
+      "fallback": false,
+      "author": null,
+      "secondary": [
+        "Provas recentes de Limeira"
+      ],
+      "newSpecialist": true,
+      "proof": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/0befc103-f9a0-48f3-98bd-6b620329ac84.pdf",
+      "keyurl": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/cad5c34b-9516-46bc-a720-da4113b605ed.pdf"
+    },
+    {
+      "id": "LIM26-ESP-Q46",
+      "n": 46,
+      "area": "CE",
+      "eixo": "CE-ESP",
+      "topic": "Organização da escola inclusiva",
+      "key": "A",
+      "img": "img/simone/LIM26-ESP-Q46.jpg",
+      "pages": [
+        "img/simone/LIM26-ESP-p14.jpg"
+      ],
+      "base": null,
+      "text": "",
+      "source": "Limeira — Professor Substituto de Educação Especial",
+      "p": 14,
+      "role": "ESP",
+      "preferred": "ESP",
+      "fallback": false,
+      "author": null,
+      "secondary": [
+        "Provas recentes de Limeira"
+      ],
+      "newSpecialist": true,
+      "proof": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/0befc103-f9a0-48f3-98bd-6b620329ac84.pdf",
+      "keyurl": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/cad5c34b-9516-46bc-a720-da4113b605ed.pdf"
+    },
+    {
+      "id": "LIM26-ESP-Q47",
+      "n": 47,
+      "area": "CE",
+      "eixo": "CE-ESP",
+      "topic": "Democracia e prática pedagógica",
+      "key": "C",
+      "img": "img/simone/LIM26-ESP-Q47.jpg",
+      "pages": [
+        "img/simone/LIM26-ESP-p15.jpg"
+      ],
+      "base": null,
+      "text": "",
+      "source": "Limeira — Professor Substituto de Educação Especial",
+      "p": 15,
+      "role": "ESP",
+      "preferred": "ESP",
+      "fallback": false,
+      "author": null,
+      "secondary": [
+        "Provas recentes de Limeira"
+      ],
+      "newSpecialist": true,
+      "proof": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/0befc103-f9a0-48f3-98bd-6b620329ac84.pdf",
+      "keyurl": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/cad5c34b-9516-46bc-a720-da4113b605ed.pdf"
+    },
+    {
+      "id": "LIM26-ESP-Q48",
+      "n": 48,
+      "area": "CE",
+      "eixo": "CE-ESP",
+      "topic": "Docência inclusiva",
+      "key": "E",
+      "img": "img/simone/LIM26-ESP-Q48.jpg",
+      "pages": [
+        "img/simone/LIM26-ESP-p15.jpg"
+      ],
+      "base": null,
+      "text": "",
+      "source": "Limeira — Professor Substituto de Educação Especial",
+      "p": 15,
+      "role": "ESP",
+      "preferred": "ESP",
+      "fallback": false,
+      "author": null,
+      "secondary": [
+        "Provas recentes de Limeira"
+      ],
+      "newSpecialist": true,
+      "proof": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/0befc103-f9a0-48f3-98bd-6b620329ac84.pdf",
+      "keyurl": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/cad5c34b-9516-46bc-a720-da4113b605ed.pdf"
+    },
+    {
+      "id": "LIM26-ESP-Q49",
+      "n": 49,
+      "area": "CE",
+      "eixo": "CE-ESP",
+      "topic": "Avaliação e inclusão",
+      "key": "C",
+      "img": "img/simone/LIM26-ESP-Q49.jpg",
+      "pages": [
+        "img/simone/LIM26-ESP-p15.jpg"
+      ],
+      "base": null,
+      "text": "",
+      "source": "Limeira — Professor Substituto de Educação Especial",
+      "p": 15,
+      "role": "ESP",
+      "preferred": "ESP",
+      "fallback": false,
+      "author": null,
+      "secondary": [
+        "Provas recentes de Limeira"
+      ],
+      "newSpecialist": true,
+      "proof": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/0befc103-f9a0-48f3-98bd-6b620329ac84.pdf",
+      "keyurl": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/cad5c34b-9516-46bc-a720-da4113b605ed.pdf"
+    },
+    {
+      "id": "LIM26-ESP-Q50",
+      "n": 50,
+      "area": "CE",
+      "eixo": "CE-ESP",
+      "topic": "AEE em Libras",
+      "key": "C",
+      "img": "img/simone/LIM26-ESP-Q50.jpg",
+      "pages": [
+        "img/simone/LIM26-ESP-p16.jpg"
+      ],
+      "base": null,
+      "text": "",
+      "source": "Limeira — Professor Substituto de Educação Especial",
+      "p": 16,
+      "role": "ESP",
+      "preferred": "ESP",
+      "fallback": false,
+      "author": null,
+      "secondary": [
+        "Provas recentes de Limeira"
+      ],
+      "newSpecialist": true,
+      "proof": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/0befc103-f9a0-48f3-98bd-6b620329ac84.pdf",
+      "keyurl": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/cad5c34b-9516-46bc-a720-da4113b605ed.pdf"
+    },
+    {
+      "id": "LIM26-EI-Q37",
+      "n": 37,
+      "area": "CE",
+      "eixo": "CE-INF",
+      "topic": "Alfabetização e linguística — Cagliari",
+      "key": "C",
+      "img": "img/simone/LIM26-EI-Q37.jpg",
+      "pages": [
+        "img/simone/LIM26-EI-p11.jpg"
+      ],
+      "base": null,
+      "text": "",
+      "source": "Limeira — Professor Substituto de Educação Infantil e Ensino Fundamental",
+      "p": 11,
+      "role": "INF",
+      "preferred": "INF",
+      "fallback": false,
+      "author": null,
+      "secondary": [
+        "Provas recentes de Limeira"
+      ],
+      "newSpecialist": true,
+      "proof": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/ecaea255-cbfc-431a-b382-56696f061d0b.pdf",
+      "keyurl": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/cad5c34b-9516-46bc-a720-da4113b605ed.pdf"
+    },
+    {
+      "id": "LIM26-EI-Q38",
+      "n": 38,
+      "area": "CE",
+      "eixo": "CE-INF",
+      "topic": "Texto e análise do discurso — Cagliari",
+      "key": "A",
+      "img": "img/simone/LIM26-EI-Q38.jpg",
+      "pages": [
+        "img/simone/LIM26-EI-p11.jpg"
+      ],
+      "base": null,
+      "text": "",
+      "source": "Limeira — Professor Substituto de Educação Infantil e Ensino Fundamental",
+      "p": 11,
+      "role": "INF",
+      "preferred": "INF",
+      "fallback": false,
+      "author": null,
+      "secondary": [
+        "Provas recentes de Limeira"
+      ],
+      "newSpecialist": true,
+      "proof": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/ecaea255-cbfc-431a-b382-56696f061d0b.pdf",
+      "keyurl": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/cad5c34b-9516-46bc-a720-da4113b605ed.pdf"
+    },
+    {
+      "id": "LIM26-EI-Q39",
+      "n": 39,
+      "area": "CE",
+      "eixo": "CE-INF",
+      "topic": "Escola e democracia — Saviani",
+      "key": "C",
+      "img": "img/simone/LIM26-EI-Q39.jpg",
+      "pages": [
+        "img/simone/LIM26-EI-p11.jpg"
+      ],
+      "base": null,
+      "text": "",
+      "source": "Limeira — Professor Substituto de Educação Infantil e Ensino Fundamental",
+      "p": 11,
+      "role": "INF",
+      "preferred": "INF",
+      "fallback": false,
+      "author": null,
+      "secondary": [
+        "Provas recentes de Limeira"
+      ],
+      "newSpecialist": true,
+      "proof": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/ecaea255-cbfc-431a-b382-56696f061d0b.pdf",
+      "keyurl": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/cad5c34b-9516-46bc-a720-da4113b605ed.pdf"
+    },
+    {
+      "id": "LIM26-EI-Q40",
+      "n": 40,
+      "area": "CE",
+      "eixo": "CE-INF",
+      "topic": "Escola Nova — Saviani",
+      "key": "C",
+      "img": "img/simone/LIM26-EI-Q40.jpg",
+      "pages": [
+        "img/simone/LIM26-EI-p11.jpg"
+      ],
+      "base": null,
+      "text": "",
+      "source": "Limeira — Professor Substituto de Educação Infantil e Ensino Fundamental",
+      "p": 11,
+      "role": "INF",
+      "preferred": "INF",
+      "fallback": false,
+      "author": null,
+      "secondary": [
+        "Provas recentes de Limeira"
+      ],
+      "newSpecialist": true,
+      "proof": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/ecaea255-cbfc-431a-b382-56696f061d0b.pdf",
+      "keyurl": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/cad5c34b-9516-46bc-a720-da4113b605ed.pdf"
+    },
+    {
+      "id": "LIM26-EI-Q42",
+      "n": 42,
+      "area": "CE",
+      "eixo": "CE-INF",
+      "topic": "Alfabetização — Cagliari",
+      "key": "C",
+      "img": "img/simone/LIM26-EI-Q42.jpg",
+      "pages": [
+        "img/simone/LIM26-EI-p12.jpg"
+      ],
+      "base": null,
+      "text": "",
+      "source": "Limeira — Professor Substituto de Educação Infantil e Ensino Fundamental",
+      "p": 12,
+      "role": "INF",
+      "preferred": "INF",
+      "fallback": false,
+      "author": null,
+      "secondary": [
+        "Provas recentes de Limeira"
+      ],
+      "newSpecialist": true,
+      "proof": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/ecaea255-cbfc-431a-b382-56696f061d0b.pdf",
+      "keyurl": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/cad5c34b-9516-46bc-a720-da4113b605ed.pdf"
+    },
+    {
+      "id": "LIM26-EI-Q43",
+      "n": 43,
+      "area": "CE",
+      "eixo": "CE-INF",
+      "topic": "Currículo municipal — trabalho educativo",
+      "key": "C",
+      "img": "img/simone/LIM26-EI-Q43.jpg",
+      "pages": [
+        "img/simone/LIM26-EI-p12.jpg"
+      ],
+      "base": null,
+      "text": "",
+      "source": "Limeira — Professor Substituto de Educação Infantil e Ensino Fundamental",
+      "p": 12,
+      "role": "INF",
+      "preferred": "INF",
+      "fallback": false,
+      "author": null,
+      "secondary": [
+        "Provas recentes de Limeira"
+      ],
+      "newSpecialist": true,
+      "proof": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/ecaea255-cbfc-431a-b382-56696f061d0b.pdf",
+      "keyurl": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/cad5c34b-9516-46bc-a720-da4113b605ed.pdf"
+    },
+    {
+      "id": "LIM26-EI-Q44",
+      "n": 44,
+      "area": "CE",
+      "eixo": "CE-INF",
+      "topic": "Diretrizes Curriculares da Educação Infantil",
+      "key": "E",
+      "img": "img/simone/LIM26-EI-Q44.jpg",
+      "pages": [
+        "img/simone/LIM26-EI-p12.jpg"
+      ],
+      "base": null,
+      "text": "",
+      "source": "Limeira — Professor Substituto de Educação Infantil e Ensino Fundamental",
+      "p": 12,
+      "role": "INF",
+      "preferred": "INF",
+      "fallback": false,
+      "author": null,
+      "secondary": [
+        "Provas recentes de Limeira"
+      ],
+      "newSpecialist": true,
+      "proof": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/ecaea255-cbfc-431a-b382-56696f061d0b.pdf",
+      "keyurl": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/cad5c34b-9516-46bc-a720-da4113b605ed.pdf"
+    },
+    {
+      "id": "LIM26-EI-Q46",
+      "n": 46,
+      "area": "CE",
+      "eixo": "CE-INF",
+      "topic": "Diretrizes Curriculares Gerais",
+      "key": "C",
+      "img": "img/simone/LIM26-EI-Q46.jpg",
+      "pages": [
+        "img/simone/LIM26-EI-p13.jpg"
+      ],
+      "base": null,
+      "text": "",
+      "source": "Limeira — Professor Substituto de Educação Infantil e Ensino Fundamental",
+      "p": 13,
+      "role": "INF",
+      "preferred": "INF",
+      "fallback": false,
+      "author": null,
+      "secondary": [
+        "Provas recentes de Limeira"
+      ],
+      "newSpecialist": true,
+      "proof": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/ecaea255-cbfc-431a-b382-56696f061d0b.pdf",
+      "keyurl": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/cad5c34b-9516-46bc-a720-da4113b605ed.pdf"
+    },
+    {
+      "id": "LIM26-EI-Q47",
+      "n": 47,
+      "area": "CE",
+      "eixo": "CE-INF",
+      "topic": "Concepções pedagógicas — Saviani",
+      "key": "C",
+      "img": "img/simone/LIM26-EI-Q47.jpg",
+      "pages": [
+        "img/simone/LIM26-EI-p14.jpg"
+      ],
+      "base": null,
+      "text": "",
+      "source": "Limeira — Professor Substituto de Educação Infantil e Ensino Fundamental",
+      "p": 14,
+      "role": "INF",
+      "preferred": "INF",
+      "fallback": false,
+      "author": null,
+      "secondary": [
+        "Provas recentes de Limeira"
+      ],
+      "newSpecialist": true,
+      "proof": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/ecaea255-cbfc-431a-b382-56696f061d0b.pdf",
+      "keyurl": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/cad5c34b-9516-46bc-a720-da4113b605ed.pdf"
+    },
+    {
+      "id": "LIM26-EI-Q48",
+      "n": 48,
+      "area": "CE",
+      "eixo": "CE-INF",
+      "topic": "Qualidade social da escola",
+      "key": "E",
+      "img": "img/simone/LIM26-EI-Q48.jpg",
+      "pages": [
+        "img/simone/LIM26-EI-p14.jpg"
+      ],
+      "base": null,
+      "text": "",
+      "source": "Limeira — Professor Substituto de Educação Infantil e Ensino Fundamental",
+      "p": 14,
+      "role": "INF",
+      "preferred": "INF",
+      "fallback": false,
+      "author": null,
+      "secondary": [
+        "Provas recentes de Limeira"
+      ],
+      "newSpecialist": true,
+      "proof": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/ecaea255-cbfc-431a-b382-56696f061d0b.pdf",
+      "keyurl": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/cad5c34b-9516-46bc-a720-da4113b605ed.pdf"
+    },
+    {
+      "id": "LIM26-EI-Q50",
+      "n": 50,
+      "area": "CE",
+      "eixo": "CE-INF",
+      "topic": "Princípios da Educação Básica",
+      "key": "B",
+      "img": "img/simone/LIM26-EI-Q50.jpg",
+      "pages": [
+        "img/simone/LIM26-EI-p15.jpg"
+      ],
+      "base": null,
+      "text": "",
+      "source": "Limeira — Professor Substituto de Educação Infantil e Ensino Fundamental",
+      "p": 15,
+      "role": "INF",
+      "preferred": "INF",
+      "fallback": false,
+      "author": null,
+      "secondary": [
+        "Provas recentes de Limeira"
+      ],
+      "newSpecialist": true,
+      "proof": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/ecaea255-cbfc-431a-b382-56696f061d0b.pdf",
+      "keyurl": "https://anexos-r2.selecao.net.br/uploads/301/concursos/265/anexos/cad5c34b-9516-46bc-a720-da4113b605ed.pdf"
+    }
+  ],
+  "boxes_reference_1024x1447": {
+    "LIM26-ESP": {
+      "31": [
+        90,
+        904,
+        495,
+        1350
+      ],
+      "32": [
+        540,
+        94,
+        947,
+        770
+      ],
+      "33": [
+        540,
+        782,
+        947,
+        1350
+      ],
+      "34": [
+        90,
+        94,
+        947,
+        568
+      ],
+      "35": [
+        90,
+        589,
+        947,
+        1330
+      ],
+      "36": [
+        90,
+        94,
+        947,
+        650
+      ],
+      "37": [
+        90,
+        677,
+        947,
+        1220
+      ],
+      "38": [
+        90,
+        94,
+        947,
+        491
+      ],
+      "39": [
+        90,
+        505,
+        947,
+        910
+      ],
+      "40": [
+        90,
+        923,
+        947,
+        1346
+      ],
+      "41": [
+        90,
+        94,
+        947,
+        524
+      ],
+      "42": [
+        90,
+        536,
+        947,
+        902
+      ],
+      "43": [
+        90,
+        915,
+        947,
+        1348
+      ],
+      "44": [
+        90,
+        94,
+        947,
+        494
+      ],
+      "45": [
+        90,
+        508,
+        947,
+        952
+      ],
+      "46": [
+        90,
+        966,
+        947,
+        1348
+      ],
+      "47": [
+        90,
+        94,
+        947,
+        523
+      ],
+      "48": [
+        90,
+        538,
+        947,
+        965
+      ],
+      "49": [
+        90,
+        978,
+        947,
+        1348
+      ],
+      "50": [
+        90,
+        94,
+        947,
+        557
+      ]
+    },
+    "LIM26-EI": {
+      "37": [
+        90,
+        94,
+        495,
+        746
+      ],
+      "38": [
+        90,
+        765,
+        495,
+        1350
+      ],
+      "39": [
+        540,
+        94,
+        947,
+        687
+      ],
+      "40": [
+        540,
+        708,
+        947,
+        1350
+      ],
+      "42": [
+        90,
+        765,
+        495,
+        1350
+      ],
+      "43": [
+        540,
+        94,
+        947,
+        636
+      ],
+      "44": [
+        540,
+        649,
+        947,
+        1350
+      ],
+      "46": [
+        90,
+        654,
+        947,
+        1100
+      ],
+      "47": [
+        90,
+        94,
+        947,
+        542
+      ],
+      "48": [
+        90,
+        565,
+        947,
+        1190
+      ],
+      "50": [
+        90,
+        626,
+        947,
+        1070
+      ]
+    }
+  },
+  "provenance": "Provas originais e gabarito definitivo de Limeira, outubro/novembro de 2026. Recortes manuais por inspeção visual; questões 32 e 49 da infantil anuladas, excluídas."
+}
